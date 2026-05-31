@@ -80,5 +80,5 @@ Created visualizations to analyze:
 
 ## Author
 
-Your Name
+HUMA MUNAWAR
 
